@@ -1,0 +1,35 @@
+.bc-header { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 24px; gap: 24px; flex-wrap: wrap; }
+.bc-header h1 { font-size: 28px; }
+.search-input { max-width: 340px; }
+.bc-layout { display: grid; grid-template-columns: 1fr 360px; gap: 24px; align-items: start; }
+.bc-list { display: flex; flex-direction: column; gap: 16px; }
+
+.counsellor-card { padding: 20px; cursor: pointer; transition: all 0.2s; }
+.counsellor-card.selected { border-color: var(--primary); box-shadow: var(--shadow-lg); }
+.cc-top { display: flex; align-items: flex-start; gap: 14px; margin-bottom: 14px; }
+.cc-avatar { width: 52px; height: 52px; border-radius: 50%; background: linear-gradient(135deg,var(--primary),var(--accent)); color: white; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 20px; flex-shrink: 0; }
+.cc-info { flex: 1; min-width: 0; }
+.cc-info h3 { font-size: 16px; margin-bottom: 3px; }
+.cc-spec { font-size: 13px; color: var(--primary); font-weight: 600; margin-bottom: 2px; }
+.cc-qual { margin-bottom: 6px; }
+.cc-meta { display: flex; gap: 6px; font-size: 13px; color: var(--gray-500); flex-wrap: wrap; }
+.cc-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+.cc-book-btn { width: 100%; justify-content: center; }
+
+.bc-detail { position: sticky; top: 80px; }
+.counsellor-detail-card { padding: 24px; }
+.cdc-header { display: flex; align-items: flex-start; gap: 16px; margin-bottom: 20px; }
+.cdc-avatar { width: 64px; height: 64px; border-radius: 50%; background: linear-gradient(135deg,var(--primary),var(--accent)); color: white; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 26px; flex-shrink: 0; }
+.cdc-header h2 { font-size: 20px; margin-bottom: 4px; }
+.cdc-stats { display: flex; justify-content: space-around; background: var(--gray-50); border-radius: var(--radius-sm); padding: 16px; margin-bottom: 20px; }
+.cdc-stats > div { text-align: center; }
+.cdc-stats strong { display: block; font-size: 18px; font-weight: 800; color: var(--primary); }
+.cdc-stats span { font-size: 12px; color: var(--gray-500); }
+.cdc-bio { font-size: 14px; color: var(--gray-700); line-height: 1.7; margin-bottom: 16px; }
+.cdc-section { margin-bottom: 16px; }
+.cdc-section h4 { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--gray-500); margin-bottom: 8px; }
+.avail-slots { display: flex; flex-direction: column; gap: 6px; }
+.avail-slot { display: flex; align-items: center; gap: 12px; font-size: 13px; background: var(--gray-50); padding: 6px 12px; border-radius: var(--radius-xs); }
+.avail-day { font-weight: 600; min-width: 90px; }
+
+@media (max-width: 900px) { .bc-layout { grid-template-columns: 1fr; } .bc-detail { position: static; } }

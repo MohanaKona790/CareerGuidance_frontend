@@ -1,0 +1,7 @@
+.profile-tabs { display: flex; gap: 4px; background: var(--gray-100); border-radius: var(--radius-sm); padding: 4px; margin-bottom: 20px; width: fit-content; }
+.profile-tab { padding: 8px 20px; border: none; background: none; cursor: pointer; border-radius: var(--radius-xs); font-size: 14px; font-weight: 500; color: var(--gray-500); font-family: var(--font); transition: all 0.15s; }
+.profile-tab.active { background: white; color: var(--primary); font-weight: 700; box-shadow: var(--shadow-sm); }
+.interest-picker { display: flex; flex-wrap: wrap; gap: 8px; }
+.interest-tag { padding: 6px 14px; border: 1.5px solid var(--border); border-radius: 100px; background: none; cursor: pointer; font-size: 13px; font-weight: 500; font-family: var(--font); color: var(--gray-700); transition: all 0.15s; }
+.interest-tag:hover { border-color: var(--primary); color: var(--primary); }
+.interest-tag.selected { background: var(--primary); color: white; border-color: var(--primary); }

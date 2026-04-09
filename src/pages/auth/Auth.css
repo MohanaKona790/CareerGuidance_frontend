@@ -1,0 +1,89 @@
+.auth-page {
+  min-height: 100vh; display: flex; align-items: center; justify-content: center;
+  background: linear-gradient(135deg, #EEF2FF 0%, #F0FDFF 100%);
+  padding: 32px 16px;
+}
+.auth-card {
+  background: white; border-radius: 20px; padding: 40px;
+  width: 100%; max-width: 480px;
+  box-shadow: 0 20px 60px rgba(79,70,229,0.12); border: 1px solid var(--border);
+}
+.auth-card-wide { max-width: 680px; }
+.auth-brand { margin-bottom: 28px; }
+.auth-logo-link {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-size: 18px; font-weight: 800; color: var(--primary); text-decoration: none;
+}
+.brand-logo-auth {
+  width: 34px; height: 34px; background: var(--primary);
+  border-radius: 8px; display: flex; align-items: center; justify-content: center;
+}
+.auth-card h2 { font-size: 24px; margin-bottom: 6px; }
+.auth-sub { font-size: 14px; color: var(--gray-500); margin-bottom: 24px; }
+.auth-form { margin-top: 4px; }
+.auth-footer-text { text-align: center; margin-top: 20px; font-size: 14px; color: var(--gray-500); }
+.auth-footer-text a { color: var(--primary); font-weight: 600; }
+
+/* Progress */
+.auth-progress { margin-bottom: 28px; }
+.progress-bar { height: 6px; background: var(--gray-100); border-radius: 3px; margin-bottom: 10px; }
+.progress-fill { height: 100%; background: var(--primary); border-radius: 3px; transition: width 0.4s ease; }
+.progress-steps { display: flex; justify-content: space-between; }
+.progress-step { font-size: 12px; color: var(--gray-300); font-weight: 500; }
+.progress-step.active { color: var(--primary); font-weight: 700; }
+.progress-step.done { color: var(--success); }
+
+.auth-step h2 { font-size: 22px; margin-bottom: 6px; }
+
+/* Interest picker */
+.interest-picker { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.interest-tag {
+  padding: 6px 14px; border: 1.5px solid var(--border); border-radius: 100px;
+  background: none; cursor: pointer; font-size: 13px; font-weight: 500;
+  font-family: var(--font); color: var(--gray-700); transition: all 0.15s;
+}
+.interest-tag:hover { border-color: var(--primary); color: var(--primary); }
+.interest-tag.selected { background: var(--primary); color: white; border-color: var(--primary); }
+
+/* CAPTCHA */
+.captcha-box {
+  background: var(--gray-50); border: 1px solid var(--border);
+  border-radius: var(--radius-sm); padding: 16px; margin-top: 8px;
+}
+.captcha-label { font-size: 13px; font-weight: 600; color: var(--gray-700); margin-bottom: 8px; }
+.captcha-question {
+  font-size: 22px; font-weight: 800; color: var(--primary);
+  background: white; border: 1px solid var(--border);
+  border-radius: var(--radius-xs); padding: 10px 16px; text-align: center;
+  margin-bottom: 10px; letter-spacing: 2px;
+}
+.captcha-input { margin-bottom: 0 !important; }
+.refresh-captcha {
+  background: none; border: none; cursor: pointer; font-size: 12px;
+  color: var(--primary); font-family: var(--font); margin-top: 8px; padding: 0;
+}
+
+/* Review box */
+.review-box {
+  background: var(--primary-light); border: 1px solid #C7D2FE;
+  border-radius: var(--radius-sm); padding: 16px; margin-bottom: 20px;
+}
+.review-item { display: flex; gap: 8px; font-size: 14px; margin-bottom: 6px; }
+.review-item:last-child { margin-bottom: 0; }
+.review-item span { color: var(--gray-500); min-width: 70px; }
+.review-item strong { color: var(--dark); }
+
+/* Password */
+.password-wrap { position: relative; }
+.password-toggle {
+  position: absolute; right: 12px; top: 50%; transform: translateY(-50%);
+  background: none; border: none; cursor: pointer; font-size: 16px; padding: 2px;
+}
+
+/* Demo accounts */
+.demo-accounts { background: var(--gray-50); border-radius: var(--radius-sm); padding: 14px; margin-top: 20px; }
+.demo-title { font-size: 12px; color: var(--gray-500); margin-bottom: 10px; }
+.demo-title code { background: var(--gray-100); padding: 1px 6px; border-radius: 4px; font-size: 12px; }
+.demo-list { display: flex; gap: 8px; }
+.demo-btn { flex: 1; padding: 7px 10px; background: white; border: 1px solid var(--border); border-radius: var(--radius-xs); cursor: pointer; font-size: 12px; font-weight: 600; font-family: var(--font); color: var(--primary); transition: all 0.15s; }
+.demo-btn:hover { background: var(--primary-light); border-color: var(--primary); }
